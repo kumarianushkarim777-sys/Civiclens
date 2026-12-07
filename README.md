@@ -1,16 +1,80 @@
-# React + Vite
+# 🌍 Civiclens – Making Every Voice Count
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Evidence-Grounded Civic Grievance Triage and Participatory Budgeting Platform
 
-Currently, two official plugins are available:
+Civiclens is a civic technology project designed to connect citizens with civic authorities through a digital platform for grievance management, civic issue awareness, and participatory budgeting.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 Problem Statement
 
-## React Compiler
+Citizens often face difficulties reporting civic issues, tracking complaints, and participating in local budget decisions.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Civiclens aims to make civic participation more accessible, organized, and transparent.
 
-## Expanding the ESLint configuration
+## ✨ Key Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Civic Grievances:** Digital platform for reporting civic issues.
+- **Interactive Maps:** Location-based visualization using Leaflet.
+- **Grievance Management:** Organizing and tracking civic complaints.
+- **Participatory Budgeting:** Encouraging citizen involvement in budget decisions.
+
+*Features listed above should match the functionality implemented in the project.*
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- Leaflet
+- HTML5
+- CSS3
+- Vite
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/kumarianushkarim777-sys/Civiclens.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd Civiclens
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## 👥 Team
+
+**Team Name:** Hack A Throne
+
+## 🔮 Future Scope
+
+- Enhanced grievance analysis and prioritization.
+- Improved citizen engagement.
+- More transparent participatory budgeting.
+- Further improvements to civic issue management.
+
+## 💡 Project Vision
+
+Making every citizen's voice count through technology, transparency, and participation.
+
+---
+
+**Developed as a civic technology initiative.**
